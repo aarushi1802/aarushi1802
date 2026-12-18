@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="nlp-hero.svg" alt="Animated language signals forming patterns" width="100%" />
+<img src="cat-neural.svg" alt="Cute cat researcher with neural network signal animation" width="100%" />
 
 ### Aarushi Chakraborty
 **Aspiring NLP Researcher** · Exploring language, meaning, and machine learning
@@ -11,7 +11,7 @@
 
 ---
 
-I’m interested in how computational methods can help us understand language and the patterns people express through it. I build applied machine learning projects and full-stack tools, and I’m growing toward research in **natural language processing and language technologies**.
+I’m an NLP research hopeful with a curious cat companion. I’m interested in how computational methods can help us understand language and the patterns people express through it. I build applied machine learning projects and full-stack tools, and I’m growing toward research in **natural language processing and language technologies**.
 
 ### Research interests
 
