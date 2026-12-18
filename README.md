@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="nlp-hero.svg" alt="Cute cat researcher with neural network signal animation" width="100%" />
+<img src="study-hero.gif?v=1" alt="Cute cat researcher with neural network signal animation" width="100%" />
 
 ### Aarushi Chakraborty
 **Aspiring NLP Researcher** · Exploring language, meaning, and machine learning
