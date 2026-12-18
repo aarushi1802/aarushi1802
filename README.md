@@ -1,46 +1,49 @@
 <div align="center">
 
-<img src="nlp-hero.svg" alt="Cute cat researcher with neural network signal animation" width="100%" />
+<img src="nlp-hero.svg" alt="A curious cat researcher in a cozy study" width="100%" />
 
-### Aarushi Chakraborty
-**Aspiring NLP Researcher** · Exploring language, meaning, and machine learning
+# Aarushi Chakraborty
 
-[Portfolio](https://github.com/aarushi1802/aarushi-portfolio) · [GitHub](https://github.com/aarushi1802)
+**Aspiring NLP Researcher** · Language, meaning & machine learning
+
+[Portfolio](https://github.com/aarushi1802/aarushi-portfolio)　✦　[GitHub](https://github.com/aarushi1802)
 
 </div>
 
 ---
 
-I’m an NLP research hopeful with a curious cat companion. I’m interested in how computational methods can help us understand language and the patterns people express through it. I build applied machine learning projects and full-stack tools, and I’m growing toward research in **natural language processing and language technologies**.
+### 📚 A little about me
 
-### Research interests
+I’m curious about how machines represent language—and how computational methods can help us find patterns in the stories people tell. I build applied ML projects and full-stack tools as I grow toward research in **natural language processing and language technologies**.
 
-`Natural Language Processing` · `Language Models` · `Text Representation` · `Emotion and Meaning in Text` · `Applied Machine Learning`
+### ✨ What I’m exploring
 
-### Selected work
+`Natural Language Processing`　`Language Models`　`Text Representation`  
+`Emotion & Meaning in Text`　`Applied Machine Learning`
 
-- **[Oneirix](https://github.com/aarushi1802/Oneirix)** — NLP and machine learning exploration of patterns in dream narratives; a related research manuscript is in progress.
-- **[PsychShield](https://github.com/aarushi1802/PsychShield)** — Full-stack exploration of text and speech analysis for personalized mental wellness insights.
-- **[Readible](https://github.com/aarushi1802/Readible)** — Java desktop reading and library management application with Swing, JDBC, and MySQL.
+### 🐾 Things I’ve been building
 
-### Tools I use
+| Project | A little about it | Built with |
+|:--|:--|:--|
+| [**Oneirix**](https://github.com/aarushi1802/Oneirix) | Finding patterns in dream narratives with NLP and machine learning; a related research manuscript is in progress. | Python · NLP · ML |
+| [**PsychShield**](https://github.com/aarushi1802/PsychShield) | Exploring text and speech analysis in a full-stack mental wellness platform. | Python · Django · ML |
+| [**Readible**](https://github.com/aarushi1802/Readible) | A desktop reading and digital library app inspired by Kindle and Audible. | Java · Swing · MySQL |
 
-**ML/NLP:** Python · Transformers · CNN · BiLSTM · Machine Learning  
-**Backend & data:** Django · PostgreSQL · MySQL · JDBC  
-**Frontend:** HTML · CSS · JavaScript  
-**Research:** Literature review · Technical writing · LaTeX
+### 🧶 My toolkit
 
-### GitHub activity
+**Language & ML**　Python · Transformers · CNN · BiLSTM · Machine Learning  
+**Building apps**　Django · PostgreSQL · MySQL · Java · JDBC · HTML · CSS · JavaScript  
+**Research**　Literature review · Technical writing · LaTeX
+
+### 🌱 Around GitHub
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aarushi1802&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub profile statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aarushi1802&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+<img height="155" src="https://github-readme-stats.vercel.app/api?username=aarushi1802&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub profile statistics" />
+<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aarushi1802&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
 
 <img src="https://streak-stats.demolab.com?user=aarushi1802&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
 
 </div>
 
----
-
-<div align="center"><sub>Curious about language. Building toward better questions and better models.</sub></div>
+<div align="center"><sub>Curious by nature. Learning in public, one question at a time. ☕</sub></div>
