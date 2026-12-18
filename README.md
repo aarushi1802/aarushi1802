@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="nlp-hero.svg" alt="A curious cat researcher exploring language in a cozy study" width="95%" />
+<img src="nlp-hero.svg?v=2" alt="A curious cat researcher exploring language in a cozy study" width="95%" />
 
 # Aarushi Chakraborty
 
