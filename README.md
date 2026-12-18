@@ -4,7 +4,7 @@
 
 # Aarushi Chakraborty
 
-**Aspiring NLP Researcher** · Language, meaning &amp; machine learning · [Portfolio](https://github.com/aarushi1802/aarushi-portfolio) · [GitHub](https://github.com/aarushi1802)
+**Aspiring NLP Researcher** · Language, meaning &amp; machine learning
 
 </div>
 
