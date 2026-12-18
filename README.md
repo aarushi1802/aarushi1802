@@ -2,7 +2,7 @@
 
 <img src="nlp-hero-compact.svg" alt="A curious cat researcher exploring language in a cozy study" width="95%" />
 
-# [Aarushi Chakraborty](https://github.com/aarushi1802/aarushi-portfolio)
+# [Aarushi Chakraborty](https://aarushi-portfolio-azure.vercel.app/)
 
 **Aspiring NLP Researcher** · Language, meaning &amp; machine learning
 
