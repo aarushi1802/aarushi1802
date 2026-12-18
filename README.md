@@ -2,11 +2,8 @@
 
 <img src="nlp-hero-compact.svg" alt="A curious cat researcher exploring language in a cozy study" width="95%" />
 
-# Aarushi Chakraborty
-
-**Aspiring NLP Researcher**  ·  Language, meaning & machine learning
-
-[Portfolio](https://github.com/aarushi1802/aarushi-portfolio)　✦　[GitHub](https://github.com/aarushi1802)
+<p><strong>Aarushi Chakraborty</strong><br><sub>Aspiring NLP Researcher · Language, meaning &amp; machine learning</sub></p>
+<p><a href="https://github.com/aarushi1802/aarushi-portfolio">Portfolio</a>　✦　<a href="https://github.com/aarushi1802">GitHub</a></p>
 
 </div>
 
