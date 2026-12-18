@@ -10,20 +10,20 @@
 
 ---
 
-### 📖 The question I keep coming back to
+### The question I keep coming back to
 
 **How can machines understand the patterns, meaning, and emotion carried by human language?**
 
 I’m an aspiring NLP researcher building a foundation in language technologies through applied machine learning projects, research writing, and full-stack experiments. I’m especially interested in exploring how models can reveal structure in the stories people tell.
 
-### ✨ Current areas of curiosity
+### Current areas of curiosity
 
 `Natural Language Processing`　`Language Models`　`Text Representation`  
 `Emotion & Meaning in Text`　`Applied Machine Learning`
 
 ---
 
-### 🐈 Selected work
+### Selected work
 
 **[Oneirix](https://github.com/aarushi1802/Oneirix)** · `Python` `NLP` `ML`  
 Exploring recurring patterns in dream narratives; a related IEEE-format research manuscript is in progress.
@@ -34,7 +34,7 @@ A full-stack exploration of text and speech analysis for personalized mental wel
 **[Readible](https://github.com/aarushi1802/Readible)** · `Java` `Swing` `JDBC` `MySQL`  
 A desktop reading and library-management app with catalog search, user accounts, and reading history.
 
-### 🧰 My toolkit
+### My toolkit
 
 **Language & ML**　Python · Transformers · CNN · BiLSTM · Machine Learning  
 **Applications & data**　Django · Java · JDBC · PostgreSQL · MySQL  
@@ -43,7 +43,7 @@ A desktop reading and library-management app with catalog search, user accounts,
 
 ---
 
-### 🌱 Notes from GitHub
+### Notes from GitHub
 
 <div align="center">
 
