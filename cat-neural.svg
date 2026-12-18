@@ -1,48 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img">
-<defs>
- <linearGradient id="ink"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <style>
- .line{fill:none;stroke:url(#ink);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
- .node{fill:#fff;stroke:#9b6bfa;stroke-width:3}
- .pulse{fill:#d8b4fe}
- </style>
-</defs>
-<g class="line" opacity=".75">
- <path d="M170 94L390 68 590 95 805 68 1030 94"/><path d="M170 155L390 148 590 155 805 148 1030 155"/>
- <path d="M170 216L390 225 590 216 805 225 1030 216"/>
- <path d="M170 94L390 148 590 95 805 148 1030 94"/><path d="M170 155L390 68 590 155 805 68 1030 155"/>
- <path d="M170 216L390 148 590 216 805 148 1030 216"/><path d="M170 94L390 225 590 155 805 225 1030 94"/>
- <path d="M170 216L390 68 590 95 805 225 1030 155"/>
-</g>
-<g class="node">
- <circle cx="170" cy="94" r="8"/><circle cx="170" cy="155" r="8"/><circle cx="170" cy="216" r="8"/>
- <circle cx="390" cy="68" r="8"/><circle cx="390" cy="148" r="8"/><circle cx="390" cy="225" r="8"/>
- <circle cx="590" cy="95" r="8"/><circle cx="590" cy="155" r="8"/><circle cx="590" cy="216" r="8"/>
- <circle cx="805" cy="68" r="8"/><circle cx="805" cy="148" r="8"/><circle cx="805" cy="225" r="8"/>
- <circle cx="1030" cy="94" r="8"/><circle cx="1030" cy="155" r="8"/><circle cx="1030" cy="216" r="8"/>
-</g>
-<g filter="url(#glow)">
- <circle class="pulse" r="5"><animateMotion dur="2.5s" repeatCount="indefinite" path="M170 94L390 68 590 95 805 68 1030 94"/></circle>
- <circle class="pulse" r="5"><animateMotion dur="2.8s" begin="-.9s" repeatCount="indefinite" path="M170 155L390 148 590 155 805 148 1030 155"/></circle>
- <circle fill="#f0abfc" r="5"><animateMotion dur="2.5s" repeatCount="indefinite" path="M1030 216L805 225 590 216 390 225 170 216"/></circle>
-</g>
-<!-- cat and laptop, purple line art -->
-<g class="line">
- <path d="M475 300v-42l-35-37 4 75M650 300v-42l35-37-4 75"/>
- <path d="M465 268q-5-65 35-82 35-55 80 0 40 17 35 82v30q-74 50-150 0z"/>
- <path d="M487 222q13-12 26 0M562 222q13-12 26 0"/>
- <g class="eyes">
-  <ellipse cx="500" cy="241" rx="8" ry="12" fill="#8b5cf6"/><ellipse cx="575" cy="241" rx="8" ry="12" fill="#8b5cf6"/>
-  <animate attributeName="opacity" values="1;1;0.08;1;1" keyTimes="0;0.88;0.91;0.94;1" dur="5s" repeatCount="indefinite"/>
- </g>
- <path d="M527 251l9 8 9-8M519 273q17 12 34 0"/>
- <path d="M486 185l-18-30-3 53M591 185l18-30 3 53"/>
- <path d="M482 296q-33 9-39 35l-20 47h286l-20-47q-8-26-42-35"/>
- <rect x="457" y="321" width="226" height="102" rx="9"/><path d="M445 423h250l20 13H427z"/>
- <path d="M475 343h190M475 359h130M485 385h24m14 0h24m14 0h24m14 0h24"/>
- <path d="M485 312q-16 8-11 17t16 0M655 312q16 8 11 17t-16 0"><animate attributeName="d" dur=".45s" repeatCount="indefinite" values="M485 312q-16 8-11 17t16 0M655 312q16 8 11 17t-16 0;M485 312q-8 0-4 12t18 5M655 312q8 0 4 12t-18 5;M485 312q-16 8-11 17t16 0M655 312q16 8 11 17t-16 0"/></path>
- <g><animateTransform attributeName="transform" type="rotate" values="0 540 205; -8 540 205;0 540 205" dur="4s" repeatCount="indefinite"/><path d="M493 170q47-42 94 0"/></g>
-</g>
-<text x="600" y="30" text-anchor="middle" fill="#8062a8" font-family="monospace" font-size="14" letter-spacing="4">LANGUAGE · LEARNING · UNDERSTANDING</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380">
+<defs><linearGradient id="lav"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#c084fc"/></linearGradient><style>.s{fill:none;stroke:url(#lav);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.n{fill:#fff;stroke:#9868e8;stroke-width:3}</style></defs>
+<!-- soft neural net above the character -->
+<g class="s" opacity=".62"><path d="M230 54L420 42 600 55 780 42 970 54M230 112L420 120 600 112 780 120 970 112M230 54L420 120 600 55 780 120 970 54M230 112L420 42 600 112 780 42 970 112"/></g>
+<g class="n"><circle cx="230" cy="54" r="7"/><circle cx="230" cy="112" r="7"/><circle cx="420" cy="42" r="7"/><circle cx="420" cy="120" r="7"/><circle cx="600" cy="55" r="7"/><circle cx="600" cy="112" r="7"/><circle cx="780" cy="42" r="7"/><circle cx="780" cy="120" r="7"/><circle cx="970" cy="54" r="7"/><circle cx="970" cy="112" r="7"/></g>
+<circle r="5" fill="#bd91f5"><animateMotion dur="3s" repeatCount="indefinite" path="M230 54L420 42 600 55 780 42 970 54"/></circle><circle r="5" fill="#e879f9"><animateMotion dur="3s" begin="-1s" repeatCount="indefinite" path="M970 112L780 120 600 112 420 120 230 112"/></circle>
+<!-- cat ears and head -->
+<path class="s" d="M487 209L466 145 528 177Q585 155 642 177L704 145 683 209Q701 258 672 286Q642 314 585 314T498 286Q469 258 487 209Z" fill="#fcfaff"/>
+<path class="s" d="M494 190L484 164 516 183M676 190L686 164 654 183"/>
+<!-- glasses, expressive eyes and face -->
+<g class="s"><circle cx="542" cy="235" r="28"/><circle cx="628" cy="235" r="28"/><path d="M570 235h30m-86-2-24-8m166 10 24-8M577 253l8 7 8-7M566 273q19 14 38 0"/></g>
+<g fill="#8050ce"><ellipse cx="542" cy="235" rx="7" ry="11"><animate attributeName="ry" values="11;11;1;11" keyTimes="0;.9;.93;1" dur="5s" repeatCount="indefinite"/></ellipse><ellipse cx="628" cy="235" rx="7" ry="11"><animate attributeName="ry" values="11;11;1;11" keyTimes="0;.9;.93;1" dur="5s" repeatCount="indefinite"/></ellipse></g>
+<!-- body -->
+<path class="s" d="M505 302Q585 267 665 302L703 351H467Z" fill="#fcfaff"/>
+<!-- laptop -->
+<rect x="480" y="310" width="210" height="56" rx="9" fill="#fff" stroke="#9868e8" stroke-width="4"/><path class="s" d="M462 369h246l17 10H445Z"/><path class="s" d="M505 327h160m-160 13h112"/>
+<!-- alternating typing paws -->
+<ellipse cx="527" cy="309" rx="20" ry="10" fill="#fcfaff" stroke="#9868e8" stroke-width="4"><animate attributeName="cy" values="309;303;309" dur=".42s" repeatCount="indefinite"/></ellipse><ellipse cx="647" cy="309" rx="20" ry="10" fill="#fcfaff" stroke="#9868e8" stroke-width="4"><animate attributeName="cy" values="303;309;303" dur=".42s" repeatCount="indefinite"/></ellipse>
+<!-- thought sparkles -->
+<g class="s"><path d="M742 186v18m-9-9h18M454 175v14m-7-7h14"/></g>
 </svg>
