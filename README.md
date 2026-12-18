@@ -27,31 +27,23 @@ I’m an aspiring NLP researcher building a foundation in language technologies 
 
 ### 🐈 Selected work
 
-<table>
-<tr>
-<td width="33%" valign="top">
-<h4>Oneirix</h4>
-<p>Exploring how NLP and machine learning can surface recurring patterns in dream narratives.</p>
-<p><strong>Research in progress</strong><br>A related manuscript is being prepared in IEEE format.</p>
-<p><code>Python</code> <code>NLP</code> <code>Machine Learning</code></p>
-<a href="https://github.com/aarushi1802/Oneirix">Explore Oneirix →</a>
-</td>
-<td width="33%" valign="top">
-<h4>PsychShield</h4>
-<p>A full-stack exploration of text and speech analysis for personalized mental wellness insights.</p>
-<p><strong>Focus</strong><br>Emotion recognition, stress analysis, and behavioral patterns.</p>
-<p><code>Python</code> <code>Django</code> <code>Transformers</code></p>
-<a href="https://github.com/aarushi1802/PsychShield">Explore PsychShield →</a>
-</td>
-<td width="33%" valign="top">
-<h4>Readible</h4>
-<p>A desktop reading and library management app inspired by digital book platforms.</p>
-<p><strong>Focus</strong><br>Catalog search, user accounts, and reading history.</p>
-<p><code>Java</code> <code>Swing</code> <code>MySQL</code></p>
-<a href="https://github.com/aarushi1802/Readible">Explore Readible →</a>
-</td>
-</tr>
-</table>
+#### [Oneirix →](https://github.com/aarushi1802/Oneirix)
+
+Exploring patterns in dream narratives with NLP and machine learning. A related IEEE-format research manuscript is in progress.
+
+`Python` · `NLP` · `Machine Learning`
+
+#### [PsychShield →](https://github.com/aarushi1802/PsychShield)
+
+A full-stack platform exploring text and speech analysis for personalized mental wellness insights, including emotion and stress signals.
+
+`Python` · `Django` · `Transformers`
+
+#### [Readible →](https://github.com/aarushi1802/Readible)
+
+A desktop reading and library-management app with catalog search, user accounts, and reading history.
+
+`Java` · `Swing` · `JDBC` · `MySQL`
 
 ### 🧰 My toolkit
 
