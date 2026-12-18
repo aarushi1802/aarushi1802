@@ -27,23 +27,14 @@ I’m an aspiring NLP researcher building a foundation in language technologies 
 
 ### 🐈 Selected work
 
-#### [Oneirix →](https://github.com/aarushi1802/Oneirix)
+**[Oneirix](https://github.com/aarushi1802/Oneirix)** · `Python` `NLP` `ML`  
+Exploring recurring patterns in dream narratives; a related IEEE-format research manuscript is in progress.
 
-Exploring patterns in dream narratives with NLP and machine learning. A related IEEE-format research manuscript is in progress.
+**[PsychShield](https://github.com/aarushi1802/PsychShield)** · `Python` `Django` `Transformers`  
+A full-stack exploration of text and speech analysis for personalized mental wellness insights.
 
-`Python` · `NLP` · `Machine Learning`
-
-#### [PsychShield →](https://github.com/aarushi1802/PsychShield)
-
-A full-stack platform exploring text and speech analysis for personalized mental wellness insights, including emotion and stress signals.
-
-`Python` · `Django` · `Transformers`
-
-#### [Readible →](https://github.com/aarushi1802/Readible)
-
+**[Readible](https://github.com/aarushi1802/Readible)** · `Java` `Swing` `JDBC` `MySQL`  
 A desktop reading and library-management app with catalog search, user accounts, and reading history.
-
-`Java` · `Swing` · `JDBC` · `MySQL`
 
 ### 🧰 My toolkit
 
