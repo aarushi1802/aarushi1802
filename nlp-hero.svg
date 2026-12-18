@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Language becoming patterns</title>
+  <desc id="desc">An abstract animated illustration of words flowing through a language model and forming a semantic pattern.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10152b"/><stop offset="1" stop-color="#24234b"/></linearGradient>
+    <linearGradient id="line" x1="0" x2="1"><stop stop-color="#73d7d0"/><stop offset="1" stop-color="#c39bff"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <g fill="#e9e8ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" opacity=".85">
+    <text x="62" y="90">meaning</text><text x="104" y="148">context</text><text x="48" y="208">language</text>
+    <text x="1020" y="86">vectors</text><text x="1055" y="148">patterns</text><text x="1020" y="210">insight</text>
+  </g>
+  <g fill="none" stroke="url(#line)" stroke-width="2" opacity=".58">
+    <path d="M150 84 C290 84 300 150 420 150 S520 150 600 150 S760 150 820 95 S940 85 1040 85"/>
+    <path d="M160 145 C290 145 320 100 420 100 S520 180 600 150 S750 100 820 150 S940 150 1050 150"/>
+    <path d="M140 205 C290 205 300 190 420 190 S500 120 600 150 S760 200 820 205 S950 205 1040 205"/>
+  </g>
+  <g fill="#7de0d5" filter="url(#glow)">
+    <circle r="5"><animateMotion dur="5s" repeatCount="indefinite" path="M150 84 C290 84 300 150 420 150 S520 150 600 150 S760 150 820 95 S940 85 1040 85"/></circle>
+    <circle r="4"><animateMotion dur="6s" begin="-2s" repeatCount="indefinite" path="M160 145 C290 145 320 100 420 100 S520 180 600 150 S750 100 820 150 S940 150 1050 150"/></circle>
+    <circle r="5"><animateMotion dur="5.5s" begin="-3s" repeatCount="indefinite" path="M140 205 C290 205 300 190 420 190 S500 120 600 150 S760 200 820 205 S950 205 1040 205"/></circle>
+  </g>
+  <g fill="#c39bff" stroke="#f2edff" stroke-width="1.5" filter="url(#glow)">
+    <circle cx="420" cy="100" r="7"><animate attributeName="r" values="6;9;6" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="420" cy="150" r="8"><animate attributeName="r" values="7;10;7" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="420" cy="190" r="6"><animate attributeName="r" values="5;8;5" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="600" cy="150" r="14"><animate attributeName="r" values="12;16;12" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="820" cy="95" r="7"/><circle cx="820" cy="150" r="8"/><circle cx="820" cy="205" r="6"/>
+  </g>
+  <text x="600" y="258" fill="#dcd9f4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="4">LANGUAGE · REPRESENTATION · UNDERSTANDING</text>
+</svg>
