@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="nlp-hero.svg" alt="A curious cat researcher in a cozy study" width="100%" />
+<img src="nlp-hero.svg" alt="A curious cat researcher exploring language in a cozy study" width="100%" />
 
 # Aarushi Chakraborty
 
-**Aspiring NLP Researcher** · Language, meaning & machine learning
+**Aspiring NLP Researcher**  ·  Language, meaning & machine learning
 
 [Portfolio](https://github.com/aarushi1802/aarushi-portfolio)　✦　[GitHub](https://github.com/aarushi1802)
 
@@ -12,30 +12,57 @@
 
 ---
 
-### 📚 A little about me
+### 📖 The question I keep coming back to
 
-I’m curious about how machines represent language—and how computational methods can help us find patterns in the stories people tell. I build applied ML projects and full-stack tools as I grow toward research in **natural language processing and language technologies**.
+**How can machines understand the patterns, meaning, and emotion carried by human language?**
 
-### ✨ What I’m exploring
+I’m an aspiring NLP researcher building a foundation in language technologies through applied machine learning projects, research writing, and full-stack experiments. I’m especially interested in exploring how models can reveal structure in the stories people tell.
+
+### ✨ Current areas of curiosity
 
 `Natural Language Processing`　`Language Models`　`Text Representation`  
 `Emotion & Meaning in Text`　`Applied Machine Learning`
 
-### 🐾 Things I’ve been building
+---
 
-| Project | A little about it | Built with |
-|:--|:--|:--|
-| [**Oneirix**](https://github.com/aarushi1802/Oneirix) | Finding patterns in dream narratives with NLP and machine learning; a related research manuscript is in progress. | Python · NLP · ML |
-| [**PsychShield**](https://github.com/aarushi1802/PsychShield) | Exploring text and speech analysis in a full-stack mental wellness platform. | Python · Django · ML |
-| [**Readible**](https://github.com/aarushi1802/Readible) | A desktop reading and digital library app inspired by Kindle and Audible. | Java · Swing · MySQL |
+### 🐈 Selected work
 
-### 🧶 My toolkit
+<table>
+<tr>
+<td width="33%" valign="top">
+<h4>Oneirix</h4>
+<p>Exploring how NLP and machine learning can surface recurring patterns in dream narratives.</p>
+<p><strong>Research in progress</strong><br>A related manuscript is being prepared in IEEE format.</p>
+<p><code>Python</code> <code>NLP</code> <code>Machine Learning</code></p>
+<a href="https://github.com/aarushi1802/Oneirix">Explore Oneirix →</a>
+</td>
+<td width="33%" valign="top">
+<h4>PsychShield</h4>
+<p>A full-stack exploration of text and speech analysis for personalized mental wellness insights.</p>
+<p><strong>Focus</strong><br>Emotion recognition, stress analysis, and behavioral patterns.</p>
+<p><code>Python</code> <code>Django</code> <code>Transformers</code></p>
+<a href="https://github.com/aarushi1802/PsychShield">Explore PsychShield →</a>
+</td>
+<td width="33%" valign="top">
+<h4>Readible</h4>
+<p>A desktop reading and library management app inspired by digital book platforms.</p>
+<p><strong>Focus</strong><br>Catalog search, user accounts, and reading history.</p>
+<p><code>Java</code> <code>Swing</code> <code>MySQL</code></p>
+<a href="https://github.com/aarushi1802/Readible">Explore Readible →</a>
+</td>
+</tr>
+</table>
+
+### 🧰 My toolkit
 
 **Language & ML**　Python · Transformers · CNN · BiLSTM · Machine Learning  
-**Building apps**　Django · PostgreSQL · MySQL · Java · JDBC · HTML · CSS · JavaScript  
-**Research**　Literature review · Technical writing · LaTeX
+**Applications & data**　Django · Java · JDBC · PostgreSQL · MySQL  
+**Web**　HTML · CSS · JavaScript  
+**Research practice**　Literature review · Technical writing · LaTeX
 
-### 🌱 Around GitHub
+---
+
+### 🌱 Notes from GitHub
 
 <div align="center">
 
